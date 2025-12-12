@@ -1,0 +1,47 @@
+[
+    {
+        "id": "1",
+        "category": "Family",
+        "firstname": "John",
+        "lastname": "Doe",
+        "phone": "555-0100",
+        "email": "john.doe@example.com",
+        "address": "123 Maple St"
+    },
+    {
+        "id": "2",
+        "category": "Family",
+        "firstname": "Jane",
+        "lastname": "Doe",
+        "phone": "555-0101",
+        "email": "jane.doe@example.com",
+        "address": "123 Maple St"
+    },
+    {
+        "id": "5",
+        "category": "Family",
+        "firstname": "Erik",
+        "lastname": "Gerega",
+        "phone": "5681-6890",
+        "email": "erik.gerega@gmail.com",
+        "address": "lelele"
+    },
+    {
+        "id": "4",
+        "category": "Work",
+        "firstname": "Bob",
+        "lastname": "Johnson",
+        "phone": "555-0201",
+        "email": "bob.johnson@work.com",
+        "address": "789 Pine Rd"
+    },
+    {
+        "id": "3",
+        "category": "Work",
+        "firstname": "Alice",
+        "lastname": "Smith",
+        "phone": "555-0200",
+        "email": "alice.smith@work.com",
+        "address": "456 Oak Ave"
+    }
+]

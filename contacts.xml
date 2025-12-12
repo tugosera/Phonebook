@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phonebook>
+    <category name="Family">
+        <contact id="1">
+            <firstname>John</firstname>
+            <lastname>Doe</lastname>
+            <phone>555-0100</phone>
+            <email>john.doe@example.com</email>
+            <address>123 Maple St</address>
+        </contact>
+        <contact id="2">
+            <firstname>Jane</firstname>
+            <lastname>Doe</lastname>
+            <phone>555-0101</phone>
+            <email>jane.doe@example.com</email>
+            <address>123 Maple St</address>
+        </contact>
+        <contact id="5">
+            <firstname>Erik</firstname>
+            <lastname>Gerega</lastname>
+            <phone>5681-6890</phone>
+            <email>erik.gerega@gmail.com</email>
+            <address>lelele</address>
+        </contact>
+    </category>
+
+    <category name="Work">
+        <contact id="3">
+            <firstname>Alice</firstname>
+            <lastname>Smith</lastname>
+            <phone>555-0200</phone>
+            <email>alice.smith@work.com</email>
+            <address>456 Oak Ave</address>
+        </contact>
+        <contact id="4">
+            <firstname>Bob</firstname>
+            <lastname>Johnson</lastname>
+            <phone>555-0201</phone>
+            <email>bob.johnson@work.com</email>
+            <address>789 Pine Rd</address>
+        </contact>
+    </category>
+</phonebook>
